@@ -32,8 +32,6 @@
 #include <cstdint>
 #include "RtMidi.h"
 
-class RtMidiIn;
-
 class MidiInterface
 {
 public:
